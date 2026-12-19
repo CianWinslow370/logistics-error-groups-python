@@ -1,0 +1,19 @@
+# logistics-error-groups-python
+
+> Capture and group shipment processing failures alongside a queue worker in Python.
+
+## What this repository proves
+
+User outcome: A domain-shaped shipment workflow showing grouped exception capture and queue polling with one client.
+Use case: logistics-error-tracking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.capture`
+
+Infrai capabilities used: errors.capture, queue.consume
+Runnable entry points: see README.md
+Verification sources: `test_logistics_errors.py`, `test_infrai_client.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
